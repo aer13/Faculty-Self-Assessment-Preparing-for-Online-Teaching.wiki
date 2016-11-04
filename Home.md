@@ -14,8 +14,10 @@ According to the input you have provided, you may be well suited for online teac
 Range 0 – 119
 According to the input you have provided, there appears to be areas that could inhibit your success in the online classroom at this time. Please read through your results carefully and use the references provided for more information. Here are some strategies to improve your readiness to teach online:
  
-•	Do some additional reading about teaching online
-•	Consult with colleagues who have taught online
-•	Take an online class, or observe an online class
-•	Talk to an instructional designer or elearning support person at your institution
+• Do some additional reading about teaching online
+• Consult with colleagues who have taught online
+• Take an online class, or observe an online class
+• Talk to an instructional designer or elearning support person at your institution
+
+
 
